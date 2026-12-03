@@ -1,0 +1,1108 @@
+{
+  "schema_version": "1.0",
+  "title": "AI Systems Theory Curriculum (TrenTorch Subset)",
+  "source": "https://trentorch.com/modules/aisys",
+  "mode": "theory_only",
+  "modules": [
+    {
+      "id": "math-ml",
+      "title": "Mathematics for ML",
+      "description": "Mathematical foundations underpinning machine learning: notation, linear algebra, calculus, and probability/statistics.",
+      "custom": false,
+      "topics": [
+        {
+          "id": "math-ml.notations",
+          "title": "Mathematical Notations",
+          "custom": false,
+          "subtopics": [
+            {
+              "id": "math-ml.notations.core",
+              "title": "Mathematical Notations",
+              "source_question_count": 5,
+              "theory_focus": "Reading and reasoning with ML notation: index/summation/product conventions, sets, mappings, argmax/argmin, norms, expectations, and matrix/tensor shapes.",
+              "custom": false
+            }
+          ]
+        },
+        {
+          "id": "math-ml.linear-algebra",
+          "title": "Linear Algebra",
+          "custom": false,
+          "subtopics": [
+            {
+              "id": "math-ml.linear-algebra.basics",
+              "title": "Basics",
+              "source_question_count": 7,
+              "theory_focus": "Vectors, matrices, linear combinations, dot products, matrix multiplication as linear transformations, transpose, trace, and norms.",
+              "custom": false
+            },
+            {
+              "id": "math-ml.linear-algebra.linear-systems",
+              "title": "Linear Systems",
+              "source_question_count": 5,
+              "theory_focus": "Consistency of Ax = b, rank, invertibility, determinants, Gaussian elimination intuition, overdetermined vs underdetermined systems, and least squares.",
+              "custom": false
+            },
+            {
+              "id": "math-ml.linear-algebra.subspaces",
+              "title": "Subspaces",
+              "source_question_count": 2,
+              "theory_focus": "Span, linear independence, basis, dimension, column/row/null spaces, and the fundamental theorem of linear algebra.",
+              "custom": false
+            },
+            {
+              "id": "math-ml.linear-algebra.orthogonalization",
+              "title": "Orthogonalization",
+              "source_question_count": 3,
+              "theory_focus": "Orthogonality, projections onto subspaces, orthonormal bases, Gram-Schmidt intuition, and QR decomposition.",
+              "custom": false
+            },
+            {
+              "id": "math-ml.linear-algebra.quadratic-forms",
+              "title": "Quadratic Forms",
+              "source_question_count": 4,
+              "theory_focus": "Symmetric matrices, eigenvalues/eigenvectors, spectral theorem, positive (semi-)definiteness, SVD intuition, and curvature of quadratic forms.",
+              "custom": false
+            },
+            {
+              "id": "math-ml.linear-algebra.computational-mechanics",
+              "title": "Implementation in NumPy (Computational Mechanics)",
+              "source_question_count": 7,
+              "theory_focus": "Theory-only framing: algorithmic complexity of matrix ops, broadcasting semantics conceptually, numerical stability, conditioning, and why explicit matrix inversion is avoided.",
+              "custom": false
+            }
+          ]
+        },
+        {
+          "id": "math-ml.calculus",
+          "title": "Calculus",
+          "custom": false,
+          "subtopics": [
+            {
+              "id": "math-ml.calculus.sequences-series",
+              "title": "Sequences & Series",
+              "source_question_count": 5,
+              "theory_focus": "Limits, convergence, geometric/power series, Taylor approximations, and how local linear/quadratic approximations drive optimization.",
+              "custom": false
+            },
+            {
+              "id": "math-ml.calculus.derivatives",
+              "title": "Derivatives",
+              "source_question_count": 6,
+              "theory_focus": "Partial derivatives, gradients, Jacobians, Hessians, directional derivatives, and the multivariate chain rule.",
+              "custom": false
+            },
+            {
+              "id": "math-ml.calculus.gradient-descent",
+              "title": "Gradient Descent",
+              "source_question_count": 3,
+              "theory_focus": "Steepest descent geometry, convexity, step-size stability, stationary points (minima, maxima, saddle points), and conditioning effects on convergence.",
+              "custom": false
+            }
+          ]
+        },
+        {
+          "id": "math-ml.statistics",
+          "title": "Statistics",
+          "custom": false,
+          "subtopics": [
+            {
+              "id": "math-ml.statistics.probability",
+              "title": "Probability",
+              "source_question_count": 8,
+              "theory_focus": "Random variables, joint/marginal/conditional distributions, Bayes' theorem, expectation, variance, covariance, common distributions, and LLN/CLT.",
+              "custom": false
+            },
+            {
+              "id": "math-ml.statistics.information-theory",
+              "title": "Information Theory",
+              "source_question_count": 4,
+              "theory_focus": "Self-information, Shannon entropy, cross-entropy, KL divergence (asymmetry and mode-seeking vs mass-covering), and mutual information.",
+              "custom": false
+            },
+            {
+              "id": "math-ml.statistics.inference",
+              "title": "Inference",
+              "source_question_count": 5,
+              "theory_focus": "MLE vs MAP estimation, bias-variance of estimators, confidence intervals, hypothesis testing, p-values, and Bayesian updating.",
+              "custom": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "classical-ml",
+      "title": "Classical ML",
+      "description": "Core supervised, unsupervised, semi-supervised, sequence/topic models, and rigorous evaluation theory.",
+      "custom": false,
+      "topics": [
+        {
+          "id": "classical-ml.supervised",
+          "title": "Supervised Models",
+          "custom": false,
+          "subtopics": [
+            {
+              "id": "classical-ml.supervised.linear-regression",
+              "title": "Linear Regression",
+              "source_question_count": 10,
+              "theory_focus": "OLS assumptions, normal equations vs iterative solving, geometric projection view, residuals, multicollinearity, and probabilistic Gaussian interpretation.",
+              "custom": false
+            },
+            {
+              "id": "classical-ml.supervised.logistic-regression",
+              "title": "Classification (Logistic Regression)",
+              "source_question_count": 12,
+              "theory_focus": "Log-odds, sigmoid/softmax, binary & multiclass cross-entropy, linear decision boundaries, convexity, calibration, and separability issues.",
+              "custom": false
+            },
+            {
+              "id": "classical-ml.supervised.regularized-linear",
+              "title": "Regularized Linear Models",
+              "source_question_count": 6,
+              "theory_focus": "L2 (Ridge), L1 (Lasso), Elastic Net; geometric constraint regions, why L1 induces sparsity, MAP prior equivalence (Gaussian vs Laplace), and bias-variance trade-off.",
+              "custom": false
+            },
+            {
+              "id": "classical-ml.supervised.svm",
+              "title": "Support Vector Machines",
+              "source_question_count": 11,
+              "theory_focus": "Maximum-margin intuition, hard vs soft margin (hinge loss), primal/dual formulation conceptually, support vectors, and the kernel trick (RBF, polynomial).",
+              "custom": false
+            },
+            {
+              "id": "classical-ml.supervised.decision-trees",
+              "title": "Decision Trees",
+              "source_question_count": 10,
+              "theory_focus": "Recursive partitioning, impurity criteria (Gini, entropy, MSE), greedy splitting, variance/overfitting, pruning, and axis-aligned boundaries.",
+              "custom": false
+            },
+            {
+              "id": "classical-ml.supervised.ensembles",
+              "title": "Ensembles",
+              "source_question_count": 16,
+              "theory_focus": "Bagging vs boosting vs stacking; Random Forests (decorrelation), AdaBoost, Gradient Boosting (functional gradient descent in residual space), and bias vs variance reduction.",
+              "custom": false
+            },
+            {
+              "id": "classical-ml.supervised.instance-probabilistic",
+              "title": "Instance-Based and Probabilistic",
+              "source_question_count": 8,
+              "theory_focus": "k-NN (curse of dimensionality, distance metrics, non-parametric trade-offs), Naive Bayes (conditional independence assumption, smoothing), and generative vs discriminative classifiers.",
+              "custom": false
+            },
+            {
+              "id": "classical-ml.supervised.perceptron",
+              "title": "Perceptron",
+              "source_question_count": 1,
+              "theory_focus": "Linear threshold unit, mistake-driven update rule, perceptron convergence theorem, and linear separability limitations (XOR).",
+              "custom": false
+            },
+            {
+              "id": "classical-ml.supervised.feature-selection",
+              "title": "Wrapper and Sparse Selection",
+              "source_question_count": 5,
+              "theory_focus": "Filter vs wrapper vs embedded selection, forward/backward stepwise selection, stability, overfitting in feature selection, and sparse recovery intuition.",
+              "custom": false
+            }
+          ]
+        },
+        {
+          "id": "classical-ml.unsupervised",
+          "title": "Unsupervised Learning",
+          "custom": false,
+          "subtopics": [
+            {
+              "id": "classical-ml.unsupervised.foundations",
+              "title": "Unsupervised Foundations",
+              "source_question_count": 11,
+              "theory_focus": "Latent structure discovery, density estimation, PCA (variance maximization vs reconstruction error), GMMs, and EM algorithm intuition.",
+              "custom": false
+            },
+            {
+              "id": "classical-ml.unsupervised.clustering-eval",
+              "title": "Clustering Evaluation",
+              "source_question_count": 4,
+              "theory_focus": "Internal vs external validity metrics (Silhouette, Davies-Bouldin, Calinski-Harabasz, ARI, NMI), elbow/gap methods, and why clustering evaluation is inherently ill-posed.",
+              "custom": false
+            },
+            {
+              "id": "classical-ml.unsupervised.clustering-algos",
+              "title": "Clustering Algorithms",
+              "source_question_count": 9,
+              "theory_focus": "k-Means (assumptions, initialization, local optima), hierarchical clustering (linkage criteria), DBSCAN (density reachability), and spectral clustering.",
+              "custom": false
+            },
+            {
+              "id": "classical-ml.unsupervised.manifold-projection",
+              "title": "Manifold and Projection",
+              "source_question_count": 8,
+              "theory_focus": "Manifold hypothesis, linear vs nonlinear dimensionality reduction, t-SNE, UMAP, Isomap/LLE, local vs global structure preservation, and interpretation pitfalls.",
+              "custom": false
+            },
+            {
+              "id": "classical-ml.unsupervised.distance-metric",
+              "title": "Distance and Metric Learning",
+              "source_question_count": 3,
+              "theory_focus": "Metric axioms, Euclidean vs cosine vs Mahalanobis distance, metric concentration in high dimensions, and learning task-specific similarity spaces.",
+              "custom": false
+            }
+          ]
+        },
+        {
+          "id": "classical-ml.evaluation",
+          "title": "Evaluation & Model Selection",
+          "custom": false,
+          "subtopics": [
+            {
+              "id": "classical-ml.evaluation.model-selection",
+              "title": "Evaluation and Model Selection",
+              "source_question_count": 16,
+              "theory_focus": "Generalization, bias-variance decomposition, train/val/test discipline, cross-validation schemes (k-fold, stratified, grouped, time-series), and data leakage.",
+              "custom": false
+            },
+            {
+              "id": "classical-ml.evaluation.regression-metrics",
+              "title": "Regression Metrics",
+              "source_question_count": 3,
+              "theory_focus": "MSE, RMSE, MAE, Huber, MAPE, R-squared; outlier sensitivity, optimal point predictions (mean vs median), and scale dependence.",
+              "custom": false
+            },
+            {
+              "id": "classical-ml.evaluation.classification-metrics",
+              "title": "Classification Metrics",
+              "source_question_count": 11,
+              "theory_focus": "Confusion matrix, precision/recall/F1, ROC-AUC vs PR-AUC under class imbalance, log-loss, Brier score, calibration curves, and threshold selection.",
+              "custom": false
+            },
+            {
+              "id": "classical-ml.evaluation.baselines-pipelines",
+              "title": "Baselines and Pipelines",
+              "source_question_count": 6,
+              "theory_focus": "Theory-only framing: why strong simple baselines matter, conceptual separation of fit vs transform to prevent leakage, and nested CV for hyperparameter tuning.",
+              "custom": false
+            },
+            {
+              "id": "classical-ml.evaluation.statistical-comparison",
+              "title": "Statistical Comparison",
+              "source_question_count": 5,
+              "theory_focus": "Comparing models reliably: bootstrap confidence intervals, paired tests (McNemar, paired t-test caveats on CV folds), multiple-testing correction, and practical vs statistical significance.",
+              "custom": false
+            }
+          ]
+        },
+        {
+          "id": "classical-ml.semi-supervised",
+          "title": "Semi-Supervised Learning",
+          "custom": false,
+          "subtopics": [
+            {
+              "id": "classical-ml.semi-supervised.generative-graph",
+              "title": "Generative and Graph Methods",
+              "source_question_count": 2,
+              "theory_focus": "Smoothness/cluster/manifold assumptions, generative semi-supervised mixtures, label propagation, and graph Laplacian regularization.",
+              "custom": false
+            },
+            {
+              "id": "classical-ml.semi-supervised.self-training-margin",
+              "title": "Self-Training and Margin Methods",
+              "source_question_count": 2,
+              "theory_focus": "Pseudo-labeling, confirmation bias, consistency regularization, entropy minimization, and low-density separation (transductive/semi-supervised margin methods).",
+              "custom": false
+            },
+            {
+              "id": "classical-ml.semi-supervised.clustering",
+              "title": "Semi-Supervised Clustering",
+              "source_question_count": 1,
+              "theory_focus": "Must-link and cannot-link constraints, seeded clustering, and how weak supervision reshapes cluster boundaries.",
+              "custom": false
+            }
+          ]
+        },
+        {
+          "id": "classical-ml.sequence-topic",
+          "title": "Sequence and Topic Models",
+          "custom": false,
+          "subtopics": [
+            {
+              "id": "classical-ml.sequence-topic.hmm",
+              "title": "Hidden Markov Models",
+              "source_question_count": 3,
+              "theory_focus": "Markov assumption, latent state transitions & emissions, and conceptual understanding of Forward-Backward (inference), Viterbi (decoding), and Baum-Welch (learning).",
+              "custom": false
+            },
+            {
+              "id": "classical-ml.sequence-topic.topic-models",
+              "title": "Topic Models",
+              "source_question_count": 2,
+              "theory_focus": "Bag-of-words representations, LSA/NMF vs probabilistic topic models (pLSA, LDA), Dirichlet priors, and topic coherence vs perplexity.",
+              "custom": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deep-learning",
+      "title": "Deep Learning",
+      "description": "Neural network mechanics, optimization dynamics, architectures, generative models, GNNs, and ML compiler theory.",
+      "custom": false,
+      "topics": [
+        {
+          "id": "deep-learning.core-mechanics",
+          "title": "Core Mechanics",
+          "custom": false,
+          "subtopics": [
+            {
+              "id": "deep-learning.core-mechanics.tensors",
+              "title": "Tensors",
+              "source_question_count": 11,
+              "theory_focus": "Multi-dimensional array abstractions, shapes, strides, broadcasting semantics, contiguous vs strided views, and memory layout implications.",
+              "custom": false
+            },
+            {
+              "id": "deep-learning.core-mechanics.activations",
+              "title": "Activations",
+              "source_question_count": 15,
+              "theory_focus": "Why nonlinearity is essential; sigmoid, tanh, ReLU, LeakyReLU, GELU, SiLU/Swish, SwiGLU; saturation, dying ReLUs, and gradient flow.",
+              "custom": false
+            },
+            {
+              "id": "deep-learning.core-mechanics.loss-functions",
+              "title": "Loss Functions",
+              "source_question_count": 5,
+              "theory_focus": "Connecting losses to probabilistic assumptions (MSE, cross-entropy, focal, contrastive/InfoNCE, KL), gradient behavior, and numerical stability (log-sum-exp).",
+              "custom": false
+            },
+            {
+              "id": "deep-learning.core-mechanics.autograd",
+              "title": "Autograd",
+              "source_question_count": 7,
+              "theory_focus": "Computation graphs, forward-mode vs reverse-mode automatic differentiation, vector-Jacobian products (VJPs), activation memory vs recomputation (checkpointing).",
+              "custom": false
+            }
+          ]
+        },
+        {
+          "id": "deep-learning.training-sequence",
+          "title": "Training & Sequence Models",
+          "custom": false,
+          "subtopics": [
+            {
+              "id": "deep-learning.training-sequence.optimizers",
+              "title": "Optimizers",
+              "source_question_count": 10,
+              "theory_focus": "SGD, momentum, Nesterov, AdaGrad, RMSProp, Adam, AdamW (decoupled weight decay), second-moment scaling, and optimizer state memory.",
+              "custom": false
+            },
+            {
+              "id": "deep-learning.training-sequence.lr-clipping",
+              "title": "Learning Rate & Clipping",
+              "source_question_count": 3,
+              "theory_focus": "Warmup, cosine/linear decay, cyclical schedules, batch-size scaling rules, and gradient clipping (by norm vs by value) for stability.",
+              "custom": false
+            },
+            {
+              "id": "deep-learning.training-sequence.normalization",
+              "title": "Normalization",
+              "source_question_count": 3,
+              "theory_focus": "BatchNorm, LayerNorm, RMSNorm, GroupNorm; train vs eval behavior, why normalization stabilizes optimization, and pre-norm vs post-norm.",
+              "custom": false
+            },
+            {
+              "id": "deep-learning.training-sequence.layers",
+              "title": "Layers",
+              "source_question_count": 7,
+              "theory_focus": "Linear/MLP layers, embeddings, residual connections, gating, parameter counts, and inductive biases of core building blocks.",
+              "custom": false
+            },
+            {
+              "id": "deep-learning.training-sequence.training-loop",
+              "title": "Training Loop (Conceptual Dynamics)",
+              "source_question_count": 4,
+              "theory_focus": "Theory-only framing: forward/loss/backward/step lifecycle, gradient accumulation, mini-batch stochasticity, mixed precision dynamics, and diagnosing loss curves.",
+              "custom": false
+            },
+            {
+              "id": "deep-learning.training-sequence.regularization",
+              "title": "Regularization",
+              "source_question_count": 3,
+              "theory_focus": "Weight decay, dropout (inverted dropout & ensemble view), label smoothing, stochastic depth, early stopping, and data augmentation as implicit regularization.",
+              "custom": false
+            },
+            {
+              "id": "deep-learning.training-sequence.why-deep-works",
+              "title": "Why Deep Networks Work",
+              "source_question_count": 5,
+              "theory_focus": "Universal approximation, depth vs width expressivity, loss landscapes, initialization (Xavier/He), residual gradient highways, double descent, and implicit bias of SGD.",
+              "custom": false
+            },
+            {
+              "id": "deep-learning.training-sequence.rnn",
+              "title": "Recurrent Neural Networks",
+              "source_question_count": 7,
+              "theory_focus": "Recurrent state transitions, BPTT, vanishing/exploding gradients, LSTM/GRU gating mechanics, and sequential bottleneck vs attention.",
+              "custom": false
+            }
+          ]
+        },
+        {
+          "id": "deep-learning.architectures",
+          "title": "Architectures",
+          "custom": false,
+          "subtopics": [
+            {
+              "id": "deep-learning.architectures.core",
+              "title": "Architectures",
+              "source_question_count": 4,
+              "theory_focus": "Architectural inductive biases across MLPs, CNNs, RNNs, Transformers, Mixture-of-Experts (MoE), and State Space Models (SSMs).",
+              "custom": false
+            }
+          ]
+        },
+        {
+          "id": "deep-learning.generative",
+          "title": "Generative Models",
+          "custom": false,
+          "subtopics": [
+            {
+              "id": "deep-learning.generative.variational",
+              "title": "Variational Models",
+              "source_question_count": 1,
+              "theory_focus": "Latent variable models, ELBO derivation and trade-off (reconstruction vs KL), amortized variational inference, reparameterization trick, and posterior collapse.",
+              "custom": false
+            },
+            {
+              "id": "deep-learning.generative.adversarial",
+              "title": "Adversarial Models",
+              "source_question_count": 1,
+              "theory_focus": "Minimax game between generator and discriminator, Jensen-Shannon / Wasserstein divergence view, mode collapse, and training instability.",
+              "custom": false
+            },
+            {
+              "id": "deep-learning.generative.discrete-latent",
+              "title": "Discrete Latent Models",
+              "source_question_count": 1,
+              "theory_focus": "Vector quantization (VQ-VAE), codebook learning, straight-through estimator, codebook collapse, and discrete tokenization for generation.",
+              "custom": false
+            },
+            {
+              "id": "deep-learning.generative.masked-iterative",
+              "title": "Masked & Iterative Models",
+              "source_question_count": 1,
+              "theory_focus": "Iterative refinement and masked generative modeling (masked token prediction, denoising/diffusion intuition) vs single-pass or strictly autoregressive generation.",
+              "custom": false
+            }
+          ]
+        },
+        {
+          "id": "deep-learning.gnn",
+          "title": "Graph Neural Networks",
+          "custom": false,
+          "subtopics": [
+            {
+              "id": "deep-learning.gnn.spectral",
+              "title": "Spectral Methods",
+              "source_question_count": 3,
+              "theory_focus": "Graph Laplacian, graph Fourier transform, spectral filtering, Chebyshev approximations, and GCN derivation.",
+              "custom": false
+            },
+            {
+              "id": "deep-learning.gnn.message-passing",
+              "title": "Message Passing & Aggregation",
+              "source_question_count": 3,
+              "theory_focus": "MPNN framework (message, aggregate, update), permutation equivariance/invariance, and sum vs mean vs max aggregators.",
+              "custom": false
+            },
+            {
+              "id": "deep-learning.gnn.sampling-random-walk",
+              "title": "Sampling & Random Walk Methods",
+              "source_question_count": 3,
+              "theory_focus": "Neighbor explosion problem, GraphSAGE neighborhood sampling, DeepWalk/Node2Vec random-walk embeddings, and scalability trade-offs.",
+              "custom": false
+            },
+            {
+              "id": "deep-learning.gnn.attention",
+              "title": "Attention Mechanisms",
+              "source_question_count": 1,
+              "theory_focus": "Graph Attention Networks (GAT), learned anisotropic neighbor weighting, and graph transformers.",
+              "custom": false
+            },
+            {
+              "id": "deep-learning.gnn.discrete-equivalence",
+              "title": "Discrete & Equivalence Methods",
+              "source_question_count": 1,
+              "theory_focus": "Weisfeiler-Lehman (1-WL) graph isomorphism test, GIN expressivity, and structural equivalence limits.",
+              "custom": false
+            },
+            {
+              "id": "deep-learning.gnn.knowledge-graphs",
+              "title": "Knowledge Graphs & Embeddings",
+              "source_question_count": 2,
+              "theory_focus": "Multi-relational triples (head, relation, tail), TransE/DistMult/ComplEx/RotatE scoring intuition, and symmetry/composition modeling.",
+              "custom": false
+            },
+            {
+              "id": "deep-learning.gnn.analysis-limitations",
+              "title": "Analysis & Limitations",
+              "source_question_count": 1,
+              "theory_focus": "Over-smoothing, over-squashing, heterophily vs homophily, and expressive power bottlenecks in deep GNNs.",
+              "custom": false
+            }
+          ]
+        },
+        {
+          "id": "deep-learning.ml-compilers",
+          "title": "ML Compilers",
+          "custom": false,
+          "subtopics": [
+            {
+              "id": "deep-learning.ml-compilers.fundamentals",
+              "title": "Compiler Fundamentals",
+              "source_question_count": 10,
+              "theory_focus": "Eager vs graph execution, IR levels (high-level graph IR vs loop/hardware IR), static vs dynamic shapes, and lowering passes.",
+              "custom": false
+            },
+            {
+              "id": "deep-learning.ml-compilers.fusion",
+              "title": "Memory & Operator Fusion",
+              "source_question_count": 4,
+              "theory_focus": "Arithmetic intensity, roofline model (compute-bound vs memory-bandwidth-bound), kernel launch overhead, and how vertical/horizontal fusion cuts HBM traffic.",
+              "custom": false
+            },
+            {
+              "id": "deep-learning.ml-compilers.quantization",
+              "title": "Quantization & Compression",
+              "source_question_count": 4,
+              "theory_focus": "Uniform affine/symmetric quantization, scale & zero-point, PTQ vs QAT, outlier channels, and precision vs accuracy/bandwidth trade-offs.",
+              "custom": false
+            },
+            {
+              "id": "deep-learning.ml-compilers.sparsity",
+              "title": "Structured & Unstructured Sparsity",
+              "source_question_count": 4,
+              "theory_focus": "Magnitude/movement pruning, unstructured vs 2:4 semi-structured vs structured sparsity, and why hardware utilization determines real speedup.",
+              "custom": false
+            },
+            {
+              "id": "deep-learning.ml-compilers.autodiff",
+              "title": "Automatic Differentiation",
+              "source_question_count": 2,
+              "theory_focus": "Compiler-level source-to-source AD vs tape-based AD, joint forward-backward graph optimization, and rematerialization.",
+              "custom": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modern-nlp",
+      "title": "Modern NLP",
+      "description": "Language modeling, tokenization, attention, modern Transformer/LLM architectures, scaling laws, fine-tuning, and evaluation.",
+      "custom": false,
+      "topics": [
+        {
+          "id": "modern-nlp.lm-foundations",
+          "title": "Language Modeling Foundations",
+          "custom": false,
+          "subtopics": [
+            {
+              "id": "modern-nlp.lm-foundations.core",
+              "title": "Language Modeling Foundations",
+              "source_question_count": 6,
+              "theory_focus": "Autoregressive factorization of sequence probability, n-grams & smoothing, perplexity, bits-per-byte, and why neural LMs overcome data sparsity.",
+              "custom": false
+            }
+          ]
+        },
+        {
+          "id": "modern-nlp.tokens-embeddings-attention",
+          "title": "Tokens, Embeddings & Attention",
+          "custom": false,
+          "subtopics": [
+            {
+              "id": "modern-nlp.tokens-embeddings-attention.tokenization",
+              "title": "Tokenization",
+              "source_question_count": 8,
+              "theory_focus": "Character vs word vs subword tokenization (BPE, WordPiece, Unigram), vocabulary size trade-offs, byte-level fallback, and tokenization failure modes (arithmetic, multilingual fertility).",
+              "custom": false
+            },
+            {
+              "id": "modern-nlp.tokens-embeddings-attention.embeddings",
+              "title": "Embeddings",
+              "source_question_count": 6,
+              "theory_focus": "Distributional hypothesis, static vs contextual embeddings, weight tying between input/output embeddings, and geometric properties of embedding spaces.",
+              "custom": false
+            },
+            {
+              "id": "modern-nlp.tokens-embeddings-attention.attention",
+              "title": "Attention",
+              "source_question_count": 8,
+              "theory_focus": "Query-Key-Value intuition, scaled dot-product (why 1/sqrt(d_k) matters), causal masking, multi-head subspaces, and quadratic O(N^2) complexity.",
+              "custom": false
+            },
+            {
+              "id": "modern-nlp.tokens-embeddings-attention.pretraining-objectives",
+              "title": "Embeddings & Pretraining Objectives",
+              "source_question_count": 8,
+              "theory_focus": "Causal LM (CLM) vs Masked LM (MLM) vs span corruption vs contrastive objectives; encoder-only, decoder-only, and encoder-decoder trade-offs.",
+              "custom": false
+            }
+          ]
+        },
+        {
+          "id": "modern-nlp.transformers-llm",
+          "title": "Transformers & LLM Engineering",
+          "custom": false,
+          "subtopics": [
+            {
+              "id": "modern-nlp.transformers-llm.block",
+              "title": "Transformer Block",
+              "source_question_count": 7,
+              "theory_focus": "Residual stream view, attention + FFN roles (routing vs key-value memory), pre-norm vs post-norm, and positional information flow.",
+              "custom": false
+            },
+            {
+              "id": "modern-nlp.transformers-llm.modern-arch",
+              "title": "Modern Transformer Architecture",
+              "source_question_count": 10,
+              "theory_focus": "RoPE (and length extrapolation), GQA/MQA, SwiGLU, RMSNorm, MoE routing & load balancing, and sliding-window/sparse attention.",
+              "custom": false
+            },
+            {
+              "id": "modern-nlp.transformers-llm.assembly",
+              "title": "Language Model Assembly",
+              "source_question_count": 9,
+              "theory_focus": "End-to-end decoder-only architecture budgeting: depth vs width, parameter allocation (embeddings vs attention vs FFN), context length bottlenecks, and logit projection.",
+              "custom": false
+            },
+            {
+              "id": "modern-nlp.transformers-llm.llm-engineering",
+              "title": "LLM Engineering (Systems & Failure Modes)",
+              "source_question_count": 10,
+              "theory_focus": "Theory-only framing: training stability (z-loss, QK-norm, spikes), data mixtures & deduplication, long-context adaptation, and hallucination/calibration mechanics.",
+              "custom": false
+            },
+            {
+              "id": "modern-nlp.transformers-llm.scaling-compute",
+              "title": "Scaling & Compute Planning",
+              "source_question_count": 6,
+              "theory_focus": "Kaplan vs Chinchilla scaling laws, 6ND training FLOPs approximation, compute-optimal vs inference-optimal over-training, and emergent vs smooth metrics.",
+              "custom": false
+            }
+          ]
+        },
+        {
+          "id": "modern-nlp.fine-tuning",
+          "title": "Fine-tuning",
+          "custom": false,
+          "subtopics": [
+            {
+              "id": "modern-nlp.fine-tuning.sft",
+              "title": "Fine-tuning",
+              "source_question_count": 5,
+              "theory_focus": "Instruction tuning (SFT), catastrophic forgetting, PEFT intuition (LoRA low-rank adaptation, adapters, prefix tuning), and data quality vs quantity.",
+              "custom": false
+            },
+            {
+              "id": "modern-nlp.fine-tuning.preference-alignment",
+              "title": "Preference Alignment",
+              "source_question_count": 6,
+              "theory_focus": "Bradley-Terry preference modeling, RLHF vs DPO/ORPO/GRPO intuition, KL penalty against reference policy, and reward hacking.",
+              "custom": false
+            }
+          ]
+        },
+        {
+          "id": "modern-nlp.evaluation",
+          "title": "Evaluation",
+          "custom": false,
+          "subtopics": [
+            {
+              "id": "modern-nlp.evaluation.core",
+              "title": "Evaluation",
+              "source_question_count": 6,
+              "theory_focus": "Perplexity vs downstream capability, benchmark contamination, LLM-as-a-judge biases, pass@k, and human/arena Elo evaluation.",
+              "custom": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inference",
+      "title": "Inference",
+      "description": "LLM inference mechanics, KV caching, quantization, serving/batching math, decoding strategies, optimization, and interpretability.",
+      "custom": false,
+      "topics": [
+        {
+          "id": "inference.core",
+          "title": "Core Inference Systems",
+          "custom": false,
+          "subtopics": [
+            {
+              "id": "inference.core.attention-mechanisms",
+              "title": "Attention Mechanisms",
+              "source_question_count": 5,
+              "theory_focus": "IO-aware attention (FlashAttention tiling & online softmax), MHA vs MQA vs GQA vs MLA memory bandwidth trade-offs.",
+              "custom": false
+            },
+            {
+              "id": "inference.core.kv-cache-decoding",
+              "title": "KV Cache and Decoding",
+              "source_question_count": 5,
+              "theory_focus": "Prefill (compute-bound) vs decode (memory-bandwidth-bound), KV cache memory formula, PagedAttention fragmentation reduction, and prefix caching.",
+              "custom": false
+            },
+            {
+              "id": "inference.core.quantization-efficiency",
+              "title": "Quantization and Numerical Efficiency",
+              "source_question_count": 7,
+              "theory_focus": "FP16/BF16/FP8/INT8/INT4 weight-only vs weight+activation quantization, KV-cache quantization, activation outliers (SmoothQuant/AWQ/GPTQ intuition).",
+              "custom": false
+            },
+            {
+              "id": "inference.core.batching-serving",
+              "title": "Batching and Serving Metrics",
+              "source_question_count": 5,
+              "theory_focus": "TTFT, TPOT/ITL, throughput vs latency Pareto frontier, static vs continuous (iteration-level) batching, chunked prefill, and disaggregated prefill/decode.",
+              "custom": false
+            },
+            {
+              "id": "inference.core.decoding-control",
+              "title": "Decoding Control",
+              "source_question_count": 6,
+              "theory_focus": "Greedy, beam search, temperature, top-k, top-p (nucleus), min-p, repetition penalties, and constrained/structured decoding (FSM/grammar masking).",
+              "custom": false
+            }
+          ]
+        },
+        {
+          "id": "inference.optimization",
+          "title": "Inference Optimization",
+          "custom": false,
+          "subtopics": [
+            {
+              "id": "inference.optimization.core",
+              "title": "Inference Optimization",
+              "source_question_count": 8,
+              "theory_focus": "Speculative decoding (draft-verify lossless acceptance math), Medusa/EAGLE, distillation, pruning, and tensor/pipeline parallelism latency trade-offs at inference.",
+              "custom": false
+            }
+          ]
+        },
+        {
+          "id": "inference.interpretability",
+          "title": "Interpretability",
+          "custom": false,
+          "subtopics": [
+            {
+              "id": "inference.interpretability.core",
+              "title": "Interpretability",
+              "source_question_count": 6,
+              "theory_focus": "Mechanistic interpretability: residual stream, superposition & polysemanticity, sparse autoencoders (SAEs), linear probes, logit lens, and activation patching/causal tracing.",
+              "custom": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reinforcement-learning",
+      "title": "Reinforcement Learning",
+      "description": "MDPs, bandits, Monte Carlo and TD control, and modern LLM post-training & alignment via RL.",
+      "custom": false,
+      "topics": [
+        {
+          "id": "reinforcement-learning.tabular",
+          "title": "Tabular Methods",
+          "custom": false,
+          "subtopics": [
+            {
+              "id": "reinforcement-learning.tabular.bandits-fundamentals",
+              "title": "Bandits & Fundamentals",
+              "source_question_count": 6,
+              "theory_focus": "Agent-environment loop, exploration vs exploitation, regret, MDPs, returns, discounting (gamma), and Markov property.",
+              "custom": false
+            },
+            {
+              "id": "reinforcement-learning.tabular.rl-foundations",
+              "title": "Reinforcement Learning Foundations",
+              "source_question_count": 2,
+              "theory_focus": "Value functions (V, Q), Bellman expectation & optimality equations, and dynamic programming (policy iteration vs value iteration).",
+              "custom": false
+            },
+            {
+              "id": "reinforcement-learning.tabular.k-armed-bandits",
+              "title": "K-Armed Bandits",
+              "source_question_count": 3,
+              "theory_focus": "Epsilon-greedy, optimistic initial values, UCB (optimism under uncertainty), Thompson sampling, and non-stationary bandits.",
+              "custom": false
+            },
+            {
+              "id": "reinforcement-learning.tabular.monte-carlo",
+              "title": "Monte Carlo Methods",
+              "source_question_count": 7,
+              "theory_focus": "Model-free learning from complete episodes, first-visit vs every-visit MC, exploring starts, on-policy vs off-policy importance sampling, and high-variance/zero-bias trade-off.",
+              "custom": false
+            },
+            {
+              "id": "reinforcement-learning.tabular.mc-and-td",
+              "title": "Monte Carlo and Temporal Difference",
+              "source_question_count": 2,
+              "theory_focus": "Bootstrapping vs sampling, bias-variance spectrum between MC and TD(0), n-step returns, and eligibility traces (TD(lambda)).",
+              "custom": false
+            },
+            {
+              "id": "reinforcement-learning.tabular.td-learning",
+              "title": "Temporal Difference Learning",
+              "source_question_count": 6,
+              "theory_focus": "TD error, SARSA (on-policy) vs Q-learning (off-policy), Expected SARSA, maximization bias, and Double Q-learning.",
+              "custom": false
+            },
+            {
+              "id": "reinforcement-learning.tabular.advanced-tabular",
+              "title": "Advanced Tabular Methods",
+              "source_question_count": 3,
+              "theory_focus": "Model-based vs model-free planning (Dyna-Q), prioritized sweeping, dead-ends/function approximation preview (deadly triad).",
+              "custom": false
+            }
+          ]
+        },
+        {
+          "id": "reinforcement-learning.post-training",
+          "title": "Post-Training & Alignment",
+          "custom": false,
+          "subtopics": [
+            {
+              "id": "reinforcement-learning.post-training.rlhf-pipeline",
+              "title": "RLHF Pipeline",
+              "source_question_count": 5,
+              "theory_focus": "End-to-end SFT -> Reward Model -> RL optimization pipeline, preference data collection, reward modeling pitfalls, and reference KL regularization.",
+              "custom": false
+            },
+            {
+              "id": "reinforcement-learning.post-training.policy-optimization",
+              "title": "Policy Optimization Algorithms",
+              "source_question_count": 4,
+              "theory_focus": "Policy gradients (REINFORCE), variance reduction & baselines/GAE, trust regions (TRPO), PPO clipped objective, GRPO (critic-free group relative advantage), and DPO.",
+              "custom": false
+            },
+            {
+              "id": "reinforcement-learning.post-training.alignment-considerations",
+              "title": "Alignment Considerations",
+              "source_question_count": 4,
+              "theory_focus": "Goodhart's law & reward hacking, sycophancy, specification gaming, Constitutional AI / RLAIF, and helpfulness-harmlessness-honesty trade-offs.",
+              "custom": false
+            },
+            {
+              "id": "reinforcement-learning.post-training.efficient-ft",
+              "title": "Efficient Fine-Tuning",
+              "source_question_count": 2,
+              "theory_focus": "Parameter- and memory-efficient RL/post-training trade-offs (LoRA in RLHF, critic-free methods, online vs offline preference optimization).",
+              "custom": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "agentic-genai",
+      "title": "Agentic & GenAI",
+      "description": "Agent loops, orchestration, durable state, tools/protocols, memory/retrieval, streaming/self-improvement, and agent safety/eval.",
+      "custom": false,
+      "topics": [
+        {
+          "id": "agentic-genai.realtime-self-improvement",
+          "title": "Real-Time & Self-Improving Agents",
+          "custom": false,
+          "subtopics": [
+            {
+              "id": "agentic-genai.realtime-self-improvement.streaming",
+              "title": "Streaming and Real-Time Agents",
+              "source_question_count": 5,
+              "theory_focus": "Latency budgets, turn-taking/barge-in, speculative tool execution, streaming state updates, and voice/multimodal real-time constraints.",
+              "custom": false
+            },
+            {
+              "id": "agentic-genai.realtime-self-improvement.synthetic-data",
+              "title": "Synthetic Data and Self-Improvement",
+              "source_question_count": 5,
+              "theory_focus": "Self-play, verifier-guided filtering (rejection sampling/STaR), model collapse risks from recursive synthetic training, and trajectory distillation.",
+              "custom": false
+            }
+          ]
+        },
+        {
+          "id": "agentic-genai.orchestration",
+          "title": "Orchestration",
+          "custom": false,
+          "subtopics": [
+            {
+              "id": "agentic-genai.orchestration.agent-loop",
+              "title": "The Agent Loop",
+              "source_question_count": 5,
+              "theory_focus": "Observe-Think-Act (ReAct) cycle, stopping conditions, context window management, compounding error probabilities across steps, and human-in-the-loop checkpoints.",
+              "custom": false
+            },
+            {
+              "id": "agentic-genai.orchestration.multi-agent",
+              "title": "Multi-Agent Orchestration",
+              "source_question_count": 2,
+              "theory_focus": "Supervisor/worker, debate, handoff, and peer topologies; when multi-agent helps (context isolation, specialization) vs when single-agent is superior (coordination tax).",
+              "custom": false
+            },
+            {
+              "id": "agentic-genai.orchestration.state-durable",
+              "title": "Agent State and Durable Execution",
+              "source_question_count": 3,
+              "theory_focus": "Checkpointing, idempotency of side-effecting tools, replayability, long-running workflows, and recovery from partial failures.",
+              "custom": false
+            },
+            {
+              "id": "agentic-genai.orchestration.learning-experience",
+              "title": "Agent Learning and Experience",
+              "source_question_count": 5,
+              "theory_focus": "In-context adaptation, episodic experience replay, reflection/critique loops, skill libraries, and limits of non-parametric self-correction without external feedback.",
+              "custom": false
+            },
+            {
+              "id": "agentic-genai.orchestration.planning-workflows",
+              "title": "Planning & Workflows",
+              "source_question_count": 6,
+              "theory_focus": "Deterministic workflows vs autonomous agents, plan-and-execute, tree/graph search over thoughts, dynamic replanning, and cost/reliability trade-offs.",
+              "custom": false
+            }
+          ]
+        },
+        {
+          "id": "agentic-genai.tools-protocols",
+          "title": "Tools & Protocols",
+          "custom": false,
+          "subtopics": [
+            {
+              "id": "agentic-genai.tools-protocols.core",
+              "title": "Tools & Protocols",
+              "source_question_count": 6,
+              "theory_focus": "Function calling schemas, tool selection ambiguity at scale, MCP/A2A protocol abstractions, sandboxing/least-privilege boundaries, and error-recovery contracts.",
+              "custom": false
+            }
+          ]
+        },
+        {
+          "id": "agentic-genai.memory-retrieval",
+          "title": "Memory & Retrieval",
+          "custom": false,
+          "subtopics": [
+            {
+              "id": "agentic-genai.memory-retrieval.core",
+              "title": "Memory & Retrieval",
+              "source_question_count": 6,
+              "theory_focus": "Working vs episodic vs semantic memory; RAG architecture (chunking, dense vs sparse/BM25 hybrid retrieval, reranking, query rewriting) and retrieval failure modes.",
+              "custom": false
+            }
+          ]
+        },
+        {
+          "id": "agentic-genai.safety-eval",
+          "title": "Safety & Evaluation",
+          "custom": false,
+          "subtopics": [
+            {
+              "id": "agentic-genai.safety-eval.guardrails",
+              "title": "Guardrails",
+              "source_question_count": 6,
+              "theory_focus": "Input/output/tool-call guardrails, defense-in-depth, prompt injection (direct & indirect), privilege separation, and precision-recall trade-offs of safety filters.",
+              "custom": false
+            },
+            {
+              "id": "agentic-genai.safety-eval.agent-eval",
+              "title": "Agent Evaluation",
+              "source_question_count": 6,
+              "theory_focus": "Outcome vs trajectory evaluation, non-determinism (pass@k vs pass^k), simulated environments, rubric graders, and regression testing.",
+              "custom": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "production-reliability",
+      "title": "Production & Reliability",
+      "description": "End-to-end production ML lifecycle, deployment, drift monitoring, reliability guardrails, agent security, observability, and benchmarking.",
+      "custom": false,
+      "topics": [
+        {
+          "id": "production-reliability.production-ml",
+          "title": "Production ML",
+          "custom": false,
+          "subtopics": [
+            {
+              "id": "production-reliability.production-ml.experiment-tracking",
+              "title": "Experiment Tracking & Versioning",
+              "source_question_count": 4,
+              "theory_focus": "Reproducibility triad (code, data, model/config lineage), model registries, artifact immutability, and train-serve skew prevention.",
+              "custom": false
+            },
+            {
+              "id": "production-reliability.production-ml.deployment-serving",
+              "title": "Deployment & Serving",
+              "source_question_count": 6,
+              "theory_focus": "Batch vs online vs streaming inference, shadow/canary/blue-green rollouts, autoscaling bottlenecks, SLA/SLO budgets, and graceful degradation.",
+              "custom": false
+            },
+            {
+              "id": "production-reliability.production-ml.monitoring-drift",
+              "title": "Monitoring & Drift",
+              "source_question_count": 4,
+              "theory_focus": "Covariate shift, label shift, concept drift; statistical drift detectors (PSI, KS, Wasserstein), delayed ground-truth labels, and retraining triggers.",
+              "custom": false
+            },
+            {
+              "id": "production-reliability.production-ml.inference-opt-apps",
+              "title": "Inference Optimization for Applications",
+              "source_question_count": 5,
+              "theory_focus": "Application-level cost/latency levers: semantic caching, model routing/cascading, prompt compression, batching policies, and quality-cost-latency triangles.",
+              "custom": false
+            }
+          ]
+        },
+        {
+          "id": "production-reliability.reliability-safety",
+          "title": "Reliability, Safety & Evaluation",
+          "custom": false,
+          "subtopics": [
+            {
+              "id": "production-reliability.reliability-safety.guardrails-retry",
+              "title": "Guardrails, Retry and Evaluation",
+              "source_question_count": 3,
+              "theory_focus": "Structured-output validation, bounded retries with backoff & fallback models, circuit breakers, and online vs offline evaluation loops.",
+              "custom": false
+            },
+            {
+              "id": "production-reliability.reliability-safety.agent-security",
+              "title": "Agent Security",
+              "source_question_count": 2,
+              "theory_focus": "Threat modeling for AI agents: data exfiltration, confused-deputy attacks, indirect prompt injection, tool sandboxing, and blast-radius minimization.",
+              "custom": false
+            },
+            {
+              "id": "production-reliability.reliability-safety.agent-observability",
+              "title": "Agent Observability",
+              "source_question_count": 5,
+              "theory_focus": "Traces, spans, token/cost/latency attribution, failure-mode taxonomy, online anomaly detection, and feedback loops from production traces to eval sets.",
+              "custom": false
+            },
+            {
+              "id": "production-reliability.reliability-safety.benchmarking-capstone",
+              "title": "Benchmarking and Capstone",
+              "source_question_count": 3,
+              "theory_focus": "Designing end-to-end system benchmarks, load/stress testing, tail latency (p95/p99), total cost of ownership, and architectural trade-off synthesis.",
+              "custom": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
