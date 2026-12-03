@@ -4,10 +4,10 @@ A portable, harness-agnostic **Agent Skill** for mastering **AI Systems theory**
 
 ## Install with `npx skills add`
 
-Once pushed to GitHub, anyone can install this skill in one command:
+Install this skill in any supported agent harness (**Antigravity**, **Claude Code**, **Codex**, **Cline**, **Cursor**, etc.) with one command:
 
 ```bash
-npx skills add <your-github-username>/<your-repo-name>
+npx skills add prafulsapkota/ai-theory-tutor
 ```
 
 Or install directly for a specific harness using the bundled local installer:
@@ -69,15 +69,24 @@ Prompt your agent with:
 - *"Show my AI theory progress and resume where we left off."*
 - *"Add a new subtopic on Speculative Decoding variants under Inference Optimization."*
 
-## Publishing to GitHub
+## Direct CLI Usage (`tracker.py`)
 
 ```bash
-cd /home/prafulsapkota/Downloads/NJ_P
-git remote add origin https://github.com/<your-github-username>/<your-repo-name>.git
-git push -u origin main
+# Check status & mastery progress (auto-initializes ~/.ai-theory-tutor/ on first run)
+python3 skills/ai-theory-tutor/scripts/tracker.py status
+python3 skills/ai-theory-tutor/scripts/tracker.py list --module modern-nlp
+python3 skills/ai-theory-tutor/scripts/tracker.py next
+
+# Extend the curriculum anytime
+python3 skills/ai-theory-tutor/scripts/tracker.py add-module --id computer-vision --title "Computer Vision" --description "Vision architectures and generation."
+python3 skills/ai-theory-tutor/scripts/tracker.py add-topic --module computer-vision --id vision-arch --title "Deep Vision Architectures"
+python3 skills/ai-theory-tutor/scripts/tracker.py add-subtopic --topic computer-vision.vision-arch --id vit --title "Vision Transformer" --theory-focus "Patchification, positional embeddings, inductive bias vs CNNs."
 ```
 
-Then install anywhere via:
+## Updating
+
 ```bash
-npx skills add <your-github-username>/<your-repo-name>
+npx skills update
 ```
+
+Your learning progress and custom curriculum additions in `~/.ai-theory-tutor/` are preserved automatically across updates.
